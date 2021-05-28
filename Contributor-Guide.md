@@ -10,3 +10,5 @@
 2. Make the changes you need on your fork and commit (save) them locally
 3. Open a pull request in [Pull Requests](https://github.com/ManyJourneys/KemeticCommons/pulls) and explain what changes you have made
 4. The Maintainer team will have a look at it and push it (that is add it) to the main Kemetic Commons repository
+
+For more info on Pull Requests, please see the [GitHub guide](https://docs.github.com/en/github/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests)
